@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.23.2"
+  version: "0.23.3"
   hypothesis_min: "6.170.10"
   python_check_max: "3.15"
   # test_from_schema.py:  expects many MB of JSON schema
@@ -18,7 +18,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/h/hypothesis-jsonschema/hypothesis_jsonschema-${{ version }}.tar.gz
-    sha256: 43a5f21c67f7cdccd6e3e0d1300cb5261bede6c046e3eff8a73c094b4afdf761
+    sha256: 644b1d206d216c1d810cc8cec85dd705f49e0746df99ae244f35d4a80da62c80
   - url: https://raw.githubusercontent.com/Zac-HD/hypothesis-jsonschema/${{ test_commit }}/tests/gen_schemas.py
     sha256: 69d0e8d530a807968d90de0a900d9d301ef1a60d89ce0e5602bac30c8362fb2d
     target_directory: tests
