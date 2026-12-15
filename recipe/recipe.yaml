@@ -4,6 +4,8 @@ schema_version: 1
 context:
   version: "0.23.3"
   hypothesis_min: "6.172.0"
+  # closest available to min
+  hypothesis_check_min: "6.173.0"
   python_check_max: "3.15"
   # test_from_schema.py:  expects many MB of JSON schema
   # test_version.py:      only tests repo files
@@ -61,7 +63,7 @@ tests:
         - run_test.py
     requirements:
       run:
-        - hypothesis ${{ hypothesis_min }}.*
+        - hypothesis ${{ hypothesis_check_min }}.*
         - jsonschema-with-format
         - pip
         - pytest-cov
